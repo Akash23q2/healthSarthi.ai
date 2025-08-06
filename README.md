@@ -66,15 +66,14 @@ The app accepts natural language queries about symptoms or health questions. Exa
 
 ## Screenshots
 
-![Main Interface](screenshots/main_interface.png)
+![Main Interface](./src/1.jpeg)
 *Healthcare agent main interface*
 
-![Symptom Analysis](screenshots/symptom_analysis.png)
+![Symptom Analysis](./src/2.jpeg)
 *Disease prediction results*
 
 ## Demo Video
-
-[![Demo Video](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/VIDEO_ID)
+[![Demo Video](./src/demo.mp4)
 *Click to watch the demo*
 
 ## Technical Details
